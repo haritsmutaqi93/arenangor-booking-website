@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Arenangor Admin",
+      "email": "admin@arenangor.test",
+      "phone": "081200000001",
+      "passwordHash": "demo-admin",
+      "role": "admin",
+      "createdAt": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "id": "usr_member",
+      "name": "Demo Member",
+      "email": "member@arenangor.test",
+      "phone": "081200000002",
+      "passwordHash": "demo-member",
+      "role": "user",
+      "createdAt": "2026-06-11T00:00:00.000Z"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac_mini_soccer",
+      "name": "Mini Soccer Field",
+      "category": "Field",
+      "description": "Outdoor mini soccer field for casual matches, training, and student leagues.",
+      "pricePerHour": 180000,
+      "capacity": 14,
+      "status": "active",
+      "image": "mini-soccer"
+    },
+    {
+      "id": "fac_futsal",
+      "name": "Futsal Court",
+      "category": "Court",
+      "description": "Indoor futsal court with reliable flooring, lighting, and student-friendly hourly pricing.",
+      "pricePerHour": 140000,
+      "capacity": 10,
+      "status": "active",
+      "image": "futsal"
+    },
+    {
+      "id": "fac_basketball",
+      "name": "Basketball Court",
+      "category": "Court",
+      "description": "Full basketball court for practice, friendly matches, and campus competitions.",
+      "pricePerHour": 130000,
+      "capacity": 12,
+      "status": "active",
+      "image": "basketball"
+    },
+    {
+      "id": "fac_badminton",
+      "name": "Badminton Court",
+      "category": "Court",
+      "description": "Clean badminton court with flexible morning, afternoon, and evening slots.",
+      "pricePerHour": 70000,
+      "capacity": 4,
+      "status": "active",
+      "image": "badminton"
+    },
+    {
+      "id": "fac_tennis",
+      "name": "Tennis Court",
+      "category": "Court",
+      "description": "Tennis court for individual training, doubles sessions, and coaching programs.",
+      "pricePerHour": 120000,
+      "capacity": 4,
+      "status": "active",
+      "image": "tennis"
+    },
+    {
+      "id": "fac_padel",
+      "name": "Padel Court",
+      "category": "Court",
+      "description": "Modern padel court for beginners, club meetups, and high-energy group play.",
+      "pricePerHour": 160000,
+      "capacity": 4,
+      "status": "active",
+      "image": "padel"
+    },
+    {
+      "id": "fac_gym",
+      "name": "Gym and Fitness Centre",
+      "category": "Fitness",
+      "description": "Fitness area for wellness-focused students and young professionals.",
+      "pricePerHour": 50000,
+      "capacity": 30,
+      "status": "active",
+      "image": "gym"
+    },
+    {
+      "id": "fac_community",
+      "name": "Community Space",
+      "category": "Community",
+      "description": "Hangout and event space for clubs, workshops, mini talks, and community nights.",
+      "pricePerHour": 90000,
+      "capacity": 40,
+      "status": "active",
+      "image": "community"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_open_gym",
+      "title": "Friday Open Gym Night",
+      "description": "A casual weekly session for students to meet new teammates and try different sports.",
+      "eventDate": "2026-07-03",
+      "status": "published"
+    },
+    {
+      "id": "evt_intercampus",
+      "title": "Inter-Campus Futsal Mini League",
+      "description": "Friendly futsal competition for campus organizations around Jatinangor.",
+      "eventDate": "2026-07-18",
+      "status": "published"
+    },
+    {
+      "id": "evt_wellness",
+      "title": "Student Wellness Morning",
+      "description": "Stretching, light training, and wellness tips for busy students.",
+      "eventDate": "2026-08-02",
+      "status": "published"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_demo_1",
+      "userId": "usr_member",
+      "facilityId": "fac_futsal",
+      "bookingDate": "2026-07-12",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "totalPrice": 280000,
+      "bookingStatus": "confirmed",
+      "paymentStatus": "paid",
+      "notes": "Demo booking for presentation.",
+      "createdAt": "2026-06-11T00:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_demo_1",
+      "bookingId": "bkg_demo_1",
+      "amount": 280000,
+      "method": "QRIS",
+      "status": "paid",
+      "paidAt": "2026-06-11T00:00:00.000Z"
+    }
+  ]
+}
